@@ -1,0 +1,33 @@
+ROBOT TASK ALLOCATION OUTPUT
+
+Robots:
+R1
+R2
+R3
+
+Tasks:
+T1
+T2
+T3
+
+Cost Matrix:
+[9, 2, 7]
+[6, 4, 3]
+[5, 8, 1]
+
+All Possible Allocations:
+[('R1', 'T1'), ('R2', 'T2'), ('R3', 'T3')] Cost=14
+[('R1', 'T1'), ('R2', 'T3'), ('R3', 'T2')] Cost=20
+[('R1', 'T2'), ('R2', 'T1'), ('R3', 'T3')] Cost=9
+[('R1', 'T2'), ('R2', 'T3'), ('R3', 'T1')] Cost=10
+[('R1', 'T3'), ('R2', 'T1'), ('R3', 'T2')] Cost=21
+[('R1', 'T3'), ('R2', 'T2'), ('R3', 'T1')] Cost=16
+
+Optimal Allocation:
+R1 -> T2
+R2 -> T1
+R3 -> T3
+
+Minimum Cost: 9
+
+Time Complexity: O(n!) (Brute Force)
